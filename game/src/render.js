@@ -1,4 +1,4 @@
-// render.js — everything the eye sees: the stands and crowd, the marked
+// render.js - everything the eye sees: the stands and crowd, the marked
 // pitch, the goals and nets, the players in their kits, and the ball.
 // World coordinates put the pitch top-left at (0, 0); this file maps them
 // onto the 1280x720 canvas with a margin for the stands.

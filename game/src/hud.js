@@ -1,4 +1,4 @@
-// hud.js — the DOM around the canvas: the scoreboard and clock, the stamina
+// hud.js - the DOM around the canvas: the scoreboard and clock, the stamina
 // meter, the event feed, and the title, banner, pause and full-time panels.
 import { TEAMS } from './config.js';
 
@@ -33,7 +33,7 @@ export function updateScoreboard(game) {
   if (active && !game.demo) {
     stamina.style.width = `${Math.round(active.stamina)}%`;
     stamina.style.background = active.stamina > 25 ? '#4ade80' : '#f87171';
-    el('stamina-label').textContent = `Stamina — ${TEAMS.home.short} #${active.num} ${active.role}`;
+    el('stamina-label').textContent = `Stamina - ${TEAMS.home.short} #${active.num} ${active.role}`;
   }
 }
 
@@ -82,7 +82,7 @@ export function showEnd(game) {
   end.style.display = 'flex';
   const { home, away } = game.score;
   el('end-title').textContent = game.winner === 'draw' ? 'DRAW' : `${TEAMS[game.winner].name.toUpperCase()} WIN`;
-  el('end-score').textContent = `${TEAMS.home.short} ${home} — ${away} ${TEAMS.away.short}`;
+  el('end-score').textContent = `${TEAMS.home.short} ${home} - ${away} ${TEAMS.away.short}`;
   el('end-text').textContent = game.result.text;
   const possTotal = game.stats.possession.home + game.stats.possession.away;
   const homePoss = possTotal === 0 ? 50 : Math.round((game.stats.possession.home / possTotal) * 100);

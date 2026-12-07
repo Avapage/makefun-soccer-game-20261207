@@ -1,4 +1,4 @@
-// random.js — a tiny seeded generator and the math helpers the game uses.
+// random.js - a tiny seeded generator and the math helpers the game uses.
 // Seeded so a screenshot staged with ?seed=N always stages the same way.
 export function mulberry32(seed) {
   let a = seed >>> 0;

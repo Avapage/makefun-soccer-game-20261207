@@ -1,4 +1,4 @@
-// ai.js — how a computer-controlled player decides what to do: keep shape,
+// ai.js - how a computer-controlled player decides what to do: keep shape,
 // press the carrier, pass when pressed, shoot in range, and a goalkeeper
 // who guards the line, dives at shots and distributes the ball.
 // Decisions are made on staggered think frames; the steering toward the

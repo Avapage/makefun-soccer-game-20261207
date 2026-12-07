@@ -1,4 +1,4 @@
-// Dockside Derby — the entry program. It copies game/ and screenshots/ from
+// Dockside Derby - the entry program. It copies game/ and screenshots/ from
 // beside this file to /output (or MAKEFUN_OUTPUT_DIR outside the grader)
 // and writes /output/dossier.json with the kit's vendored library, so the
 // judge can read the game. Node 22, standard library only.

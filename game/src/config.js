@@ -1,4 +1,4 @@
-// config.js — every tunable number for Dockside Derby lives here, so the
+// config.js - every tunable number for Dockside Derby lives here, so the
 // rest of the game reads plain words (PITCH.width, MATCH.halfSeconds) instead
 // of magic numbers.
 export const CANVAS = { width: 1280, height: 720 };

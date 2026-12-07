@@ -1,4 +1,4 @@
-// audio.js — every sound is synthesized with WebAudio, so the game ships no
+// audio.js - every sound is synthesized with WebAudio, so the game ships no
 // audio files and loads nothing over the network.
 let ctx = null;
 let muted = false;

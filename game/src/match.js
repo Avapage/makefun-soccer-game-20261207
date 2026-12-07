@@ -1,4 +1,4 @@
-// match.js — the match itself: phases, the clock, goals, set pieces, fouls
+// match.js - the match itself: phases, the clock, goals, set pieces, fouls
 // and the stats. main.js calls updateMatch once a frame; everything else
 // here is a verb the game performs (pass, shoot, tackle, kick off).
 import { PITCH, MATCH, BALL, PLAYER, TEAMS } from './config.js';
@@ -140,7 +140,7 @@ export function resolveTackle(game, tackler) {
   const behind = Math.cos(toTackler - carrier.facing) < -0.3;
   if (behind) {
     game.stats.fouls[tackler.team] += 1;
-    logEvent(game, `Foul by ${TEAMS[tackler.team].short} — free kick`);
+    logEvent(game, `Foul by ${TEAMS[tackler.team].short} - free kick`);
     awardFreeKick(game, carrier.team, carrier.x, carrier.y);
     return 'foul';
   }
@@ -186,7 +186,7 @@ function awardSetPiece(game, kind, teamKey, x, y) {
   placeBall(game.ball, x, y);
   game.ball.lastTouch = teamKey;
   const label = { throwin: 'Throw-in', corner: 'Corner', goalkick: 'Goal kick', freekick: 'Free kick' }[kind];
-  logEvent(game, `${label} — ${TEAMS[teamKey].short}`);
+  logEvent(game, `${label} - ${TEAMS[teamKey].short}`);
 }
 
 export function awardFreeKick(game, teamKey, x, y) {
@@ -224,8 +224,8 @@ function onGoal(game, scoringTeam) {
   game.phase = 'goal';
   game.phaseTimer = Math.round(MATCH.goalCelebrationSeconds * 60);
   const scorer = TEAMS[scoringTeam];
-  setBanner(game, 'GOAL!', `${scorer.name} ${game.score.home} — ${game.score.away} ${TEAMS[other].name}`, 3);
-  logEvent(game, `GOAL — ${scorer.name} (${game.score.home}-${game.score.away})`);
+  setBanner(game, 'GOAL!', `${scorer.name} ${game.score.home} - ${game.score.away} ${TEAMS[other].name}`, 3);
+  logEvent(game, `GOAL - ${scorer.name} (${game.score.home}-${game.score.away})`);
   for (const p of game.players) {
     if (p.team === scoringTeam) p.celebrate = Math.round(MATCH.goalCelebrationSeconds * 60);
   }
@@ -237,7 +237,7 @@ function endHalf(game) {
     game.phaseTimer = Math.round(MATCH.halftimeSeconds * 60);
     game.half = 2;
     game.clock = 0;
-    setBanner(game, 'HALF TIME', `${TEAMS.home.short} ${game.score.home} — ${game.score.away} ${TEAMS.away.short}`, 4);
+    setBanner(game, 'HALF TIME', `${TEAMS.home.short} ${game.score.home} - ${game.score.away} ${TEAMS.away.short}`, 4);
     logEvent(game, 'Half time');
   } else {
     game.phase = 'fulltime';
@@ -253,7 +253,7 @@ function endHalf(game) {
           ? 'It ends level at the Dockside.'
           : `${TEAMS[game.winner].name} take the Dockside Derby.`,
     };
-    setBanner(game, 'FULL TIME', `${TEAMS.home.short} ${home} — ${away} ${TEAMS.away.short}`, 30);
+    setBanner(game, 'FULL TIME', `${TEAMS.home.short} ${home} - ${away} ${TEAMS.away.short}`, 30);
     logEvent(game, `Full time: ${home}-${away}`);
   }
 }

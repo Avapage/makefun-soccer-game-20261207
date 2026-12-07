@@ -1,4 +1,4 @@
-// shots.js — screenshot staging. ?shot=kickoff|attack|goal|fulltime freezes
+// shots.js - screenshot staging. ?shot=kickoff|attack|goal|fulltime freezes
 // the game in a real state built with the match's own functions, so each
 // screenshot is a true render of the game's code at its best.
 // ?seed=N re-seeds the match so a staged shot repeats exactly.
@@ -55,8 +55,8 @@ export function stageShot(game, name) {
     game.phaseTimer = 150;
     game.score = { home: 1, away: 0 };
     game.lastScorer = 'home';
-    setBanner(game, 'GOAL!', 'Riverside Rovers 1 — 0 Harbour Athletic', 30);
-    logEvent(game, 'GOAL — Riverside Rovers (1-0)');
+    setBanner(game, 'GOAL!', 'Riverside Rovers 1 - 0 Harbour Athletic', 30);
+    logEvent(game, 'GOAL - Riverside Rovers (1-0)');
     placeBall(game.ball, PITCH.width - 18, PITCH.height / 2 - 10);
     game.ball.lastTouch = 'home';
     for (const p of game.players) {

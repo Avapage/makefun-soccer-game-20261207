@@ -1,4 +1,4 @@
-// main.js — boot and the game loop for Dockside Derby. One fixed step a
+// main.js - boot and the game loop for Dockside Derby. One fixed step a
 // frame: read the human's input, let the AI move everyone else, move the
 // players, then let the match (clock, ball, goals, set pieces) run.
 import { CANVAS, PITCH, PLAYER } from './config.js';

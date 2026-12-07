@@ -1,4 +1,4 @@
-// input.js — keyboard and mouse state, read fresh every frame by main.js.
+// input.js - keyboard and mouse state, read fresh every frame by main.js.
 // Keys are tracked by code so WASD and arrows both work, and the game never
 // depends on a key-repeat event.
 const KEYS = new Set();

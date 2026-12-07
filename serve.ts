@@ -1,4 +1,4 @@
-// serve.ts — serves game/ on http://localhost:8080 for local play-testing.
+// serve.ts - serves game/ on http://localhost:8080 for local play-testing.
 // Node 22, standard library only.
 import { createServer } from 'node:http';
 import { readFile } from 'node:fs/promises';

@@ -1,4 +1,4 @@
-// players.js — the footballers: formation spots, movement with stamina,
+// players.js - the footballers: formation spots, movement with stamina,
 // and the tackle. A player is plain data; this file only moves it.
 import { PITCH, PLAYER, TEAMS } from './config.js';
 import { clamp, dist, angleTo } from './random.js';

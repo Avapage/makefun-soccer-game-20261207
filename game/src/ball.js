@@ -1,4 +1,4 @@
-// ball.js — the ball: free physics, dribbling, trapping, and what happens
+// ball.js - the ball: free physics, dribbling, trapping, and what happens
 // when it leaves the pitch. The pitch lives in world coordinates with its
 // top-left at (0, 0); render.js maps world to screen.
 import { PITCH, BALL } from './config.js';
