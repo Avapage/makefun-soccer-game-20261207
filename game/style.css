@@ -1,0 +1,119 @@
+/* Dockside Derby — interface styling. The game itself is drawn on canvas. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #0b1f14;
+  color: #f8fafc;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 18px;
+  background: #12291b;
+  border-bottom: 2px solid #1e4630;
+}
+.brand { font-weight: 800; letter-spacing: 2px; font-size: 20px; color: #fde047; }
+.scoreboard {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #0b1f14;
+  border: 1px solid #2a5a3c;
+  border-radius: 8px;
+  padding: 6px 14px;
+  font-size: 18px;
+}
+.scoreboard .team { font-weight: 800; }
+.scoreboard .team.home { color: #60a5fa; }
+.scoreboard .team.away { color: #f87171; }
+.scoreboard .score { font-weight: 800; font-size: 24px; min-width: 22px; text-align: center; }
+.scoreboard .clock { font-variant-numeric: tabular-nums; font-weight: 700; color: #fde047; }
+.scoreboard .half { font-size: 12px; letter-spacing: 1px; color: #a7f3d0; }
+.actions { display: flex; gap: 8px; }
+button {
+  background: #1d4ed8;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+button:hover { background: #2563eb; }
+.stage { position: relative; width: 1280px; max-width: 100%; margin: 12px auto 0; }
+canvas { display: block; width: 100%; height: auto; background: #2f9e44; border-radius: 6px; }
+.overlay {
+  position: absolute;
+  inset: 0;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  background: rgba(4, 20, 10, 0.72);
+  border-radius: 6px;
+}
+.overlay .panel {
+  background: rgba(10, 32, 19, 0.95);
+  border: 1px solid #2a5a3c;
+  border-radius: 12px;
+  padding: 28px 36px;
+  max-width: 620px;
+  text-align: center;
+}
+.overlay h1 { margin: 0 0 8px; font-size: 44px; letter-spacing: 3px; color: #fde047; }
+.overlay .tagline { font-size: 17px; margin: 4px 0 12px; color: #d1fae5; }
+.overlay .blurb { font-size: 15px; line-height: 1.5; color: #e5e7eb; }
+.overlay .keys { font-size: 13px; color: #a7f3d0; line-height: 1.6; }
+.cta { display: flex; gap: 12px; justify-content: center; margin: 18px 0 8px; }
+.cta button { font-size: 17px; padding: 12px 26px; }
+#demo-btn { background: #166534; }
+#demo-btn:hover { background: #15803d; }
+.banner-wrap { background: transparent; flex-direction: column; pointer-events: none; }
+.banner-text {
+  font-size: 92px;
+  font-weight: 900;
+  letter-spacing: 6px;
+  color: #fde047;
+  text-shadow: 0 4px 0 rgba(0,0,0,0.4), 0 0 42px rgba(253, 224, 71, 0.55);
+}
+.banner-sub { font-size: 22px; font-weight: 700; color: #fff; text-shadow: 0 2px 6px rgba(0,0,0,0.7); }
+.banner-wrap.goal-flash .banner-text { animation: pop 0.5s ease-out; }
+@keyframes pop { 0% { transform: scale(0.6); } 60% { transform: scale(1.12); } 100% { transform: scale(1); } }
+.end-score { font-size: 34px; font-weight: 800; margin: 6px 0; }
+.end-stats { display: grid; grid-template-columns: 1fr 1fr; gap: 6px 26px; margin: 16px auto 4px; max-width: 420px; text-align: left; font-size: 15px; color: #d1fae5; }
+.help {
+  display: none;
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  width: 340px;
+  background: rgba(10, 32, 19, 0.97);
+  border: 1px solid #2a5a3c;
+  border-radius: 10px;
+  padding: 14px 18px;
+  font-size: 14px;
+  line-height: 1.5;
+}
+.help.open { display: block; }
+.help h2 { margin: 0 0 8px; font-size: 18px; color: #fde047; }
+.help ul { margin: 0; padding-left: 18px; }
+.help li { margin: 5px 0; }
+.bottombar {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  width: 1280px;
+  max-width: 100%;
+  margin: 10px auto 18px;
+  padding: 0 6px;
+  font-size: 14px;
+}
+.stamina { display: flex; align-items: center; gap: 10px; min-width: 320px; }
+.stamina-track { width: 170px; height: 10px; background: #1e3a2c; border-radius: 5px; overflow: hidden; }
+.stamina-fill { height: 100%; width: 100%; background: #4ade80; }
+.match-info { color: #a7f3d0; white-space: nowrap; }
+.feed { color: #e5e7eb; font-size: 13px; line-height: 1.4; }
+.feed div { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 420px; }
